@@ -1,0 +1,9 @@
+parameter,value,release_at_72h_percent
+diffusion_coefficient_cm2_s,5e-09,40.6
+diffusion_coefficient_cm2_s,1e-08,57.2
+diffusion_coefficient_cm2_s,2e-08,77.4
+diffusion_coefficient_cm2_s,5e-08,96.7
+thickness_cm,0.1,99.5
+thickness_cm,0.2,77.4
+thickness_cm,0.3,54.0
+thickness_cm,0.4,40.6

@@ -1,0 +1,5 @@
+model,parameters,R2,RMSE_percent
+Higuchi,kH=9.5538,0.9961,0.852
+Korsmeyer-Peppas,"k=0.0921, n=0.5116",0.996,0.861
+First-Order,k1=0.0252,0.8516,5.244
+Zero-Order,k0=1.7914,0.5925,8.691
